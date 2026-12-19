@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**abdurehman9025/abdurehman9025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Abdurehman Shah
 
-Here are some ideas to get you started:
+### Aspiring SOC Analyst | Cybersecurity Student | Blue Team
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I am a cybersecurity student focused on Security Operations Center (SOC) and defensive security. I am developing practical skills in network traffic analysis, threat detection, and security incident investigation.
+
+My goal is to start my career as a SOC Level 1 Analyst.
+
+## Technical Skills
+
+- Networking Fundamentals (TCP/IP, DNS, HTTP, HTTPS)
+- Network Security Fundamentals
+- Wireshark and Packet Analysis
+- Network Traffic Investigation
+
+## Currently Learning
+
+- Security Information and Event Management (SIEM)
+- Windows and Linux Log Analysis
+- Threat Intelligence
+- Security Alert Triage
+- Incident Response
+
+## Practical Projects
+
+Currently building hands-on cybersecurity projects.
+Completed investigations and reports will be published here.
+
+## Career Objective
+
+Seeking SOC Analyst internships and entry-level cybersecurity opportunities to apply my knowledge and develop practical defensive security skills.
